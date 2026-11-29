@@ -67,7 +67,7 @@ layers:
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: S, h: '$$mdi:apple-keyboard-command$$'}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: \, h: '|'}
+  - {t: \, h: '|', s: '|'}
   - ':'
   - $$mdi:pan-left$$
   - $$mdi:volume-off$$
