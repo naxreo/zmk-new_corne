@@ -137,8 +137,8 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - HOME
   - {t: '$$mdi:backspace$$', type: backspace}
-  - PG UP
-  - PG DN
+  - {t: ',', s: <}
+  - {t: ., s: '>'}
   - '?'
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
